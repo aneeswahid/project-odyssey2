@@ -1,0 +1,9 @@
+# requirements.txt
+
+kafka-python
+pandas
+pandas-ta
+nltk
+SQLAlchemy
+psycopg2-binary
+python-dotenv
